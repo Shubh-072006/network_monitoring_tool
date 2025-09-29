@@ -335,3 +335,5 @@
 2025-09-30 00:51:36,148 - NetworkMonitor - INFO - New Device: New device detected: 10.244.57.243 (Unknown)
 2025-09-30 00:51:36,148 - NetworkMonitor - INFO - New Device: New device detected: 10.244.57.145 (Unknown)
 2025-09-30 00:51:46,064 - NetworkMonitor - INFO - Network topology generated successfully
+2025-09-30 01:00:11,259 - NetworkMonitor - WARNING - Bandwidth Alert: High download detected: 1040.31 KB/s
+2025-09-30 01:00:46,548 - NetworkMonitor - INFO - Application shutting down
